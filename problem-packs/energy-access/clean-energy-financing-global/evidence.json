@@ -78,5 +78,95 @@
       "The assessment does not capture informal financing channels that may serve rural areas outside formal investment tracking."
     ],
     "confidence": "high"
+  },
+  {
+    "id": "bnef-transition-2023",
+    "problem_id": "energy-access/clean-energy-financing-global",
+    "claim": "BloombergNEF reports USD 1.77 trillion invested globally in the low-carbon energy transition in 2023.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Global Clean Energy Investment Jumps 17%, Hits $1.8 Trillion in 2023, According to BloombergNEF Report | BloombergNEF",
+      "url": "https://about.bnef.com/insights/clean-energy/global-clean-energy-investment-jumps-17-hits-1-8-trillion-in-2023-according-to-bloombergnef-report/"
+    },
+    "source_date": "2024-01-30",
+    "access_date": "2026-12-29",
+    "method": "Compare the opening paragraph with the rounded headline.",
+    "limitations": [
+      "Global annual investment across technologies. No district breakdown or local currency terms in the headline.",
+      "No concession split in this figure. Reject as a project pipeline because the public announcement does not supply deal records."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cpi-climate-2023",
+    "problem_id": "energy-access/clean-energy-financing-global",
+    "claim": "CPI reports annual global climate finance of USD 1.9 trillion for 2023.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Global climate finance hits $1.9 trillion—bridging the climate investment gap remains within reach   - CPI",
+      "url": "https://www.climatepolicyinitiative.org/press-release/global-climate-finance-hits-1-9-trillion-bridging-the-climate-investment-gap-remains-within-reach/"
+    },
+    "source_date": "2025-06-24",
+    "access_date": "2026-12-29",
+    "method": "Check the opening paragraph for the measured year and the scope of the total.",
+    "limitations": [
+      "Annual worldwide climate flows include uses beyond distributed energy. The total cannot locate borrowers or reveal transaction costs.",
+      "The headline does not assign concessional amounts to districts by technology."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ascent-burundi-appraisal",
+    "problem_id": "energy-access/clean-energy-financing-global",
+    "claim": "The ASCENT Burundi appraisal summary identifies P181494 as investment project financing and names REGIDESO and WEZA Power as implementing agencies.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Accelerating Sustainable and Clean Energy Access Transformation in Burundi (P181494) — Additional Financing Appraisal Environmental and Social Review Summary",
+      "url": "https://documents1.worldbank.org/curated/en/099120624074015072/pdf/P181494-9b72243b-0470-470c-a8eb-6968d39e6fd1.pdf"
+    },
+    "source_date": "2024-12-06",
+    "access_date": "2026-12-29",
+    "method": "Read the Basic Operation Data table on page 2 and check the operation ID against the cover.",
+    "limitations": [
+      "One Burundi project snapshot. The financing category does not give currency exposure or borrowing costs for each enterprise.",
+      "A project identifier can link records but cannot allocate concessional disbursements to individual districts."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "off-grid-capital-2022-23",
+    "problem_id": "energy-access/clean-energy-financing-global",
+    "claim": "The World Bank reports USD 1.2 billion invested in off-grid solar across 2022–23, driven largely by debt.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Off-grid Solar Could Provide First-time Electricity Access to Almost 400 Million People Globally by 2030",
+      "url": "https://www.worldbank.org/en/news/press-release/2024/10/08/off-grid-solar-could-provide-first-time-electricity-access-to-almost-400-million-people-globally-by-2030"
+    },
+    "source_date": "2024-10-08",
+    "access_date": "2026-12-29",
+    "method": "Locate the sector investment finding in the release and distinguish its two-year window from the 2030 scenario.",
+    "limitations": [
+      "Global sector aggregate over two years. Debt prevalence cannot identify firms excluded by ticket size or foreign exchange risk.",
+      "Debt includes different possible terms. The release total gives no district-level concessional share."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "sdg7-access-2023",
+    "problem_id": "energy-access/clean-energy-financing-global",
+    "claim": "The joint Tracking SDG 7 release reports more than 666 million people without electricity worldwide in 2023.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Energy access has improved, yet international financial support still needed to boost progress and address disparities",
+      "url": "https://www.who.int/news/item/25-06-2025-energy-access-has-improved--yet-international-financial-support-still-needed-to-boost-progress-and-address-disparities"
+    },
+    "source_date": "2025-06-25",
+    "access_date": "2026-12-29",
+    "method": "Check the electricity access bullet under key findings across primary indicators.",
+    "limitations": [
+      "Annual global access estimate. It does not identify underserved districts or measure enterprise financing terms.",
+      "People without electricity cannot be converted into concessional funding allocations."
+    ],
+    "confidence": "high"
   }
 ]
